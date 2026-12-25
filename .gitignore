@@ -1,0 +1,23 @@
+# Build output
+build/
+*.apk
+*.apk.idsig
+_work/
+
+# Signing
+keystore.properties
+*.keystore
+*.jks
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+Thumbs.db
+.DS_Store
